@@ -1,4 +1,6 @@
-Initial design for the Tellormon application.
+Tellormon is used to monitor and maintain the
+quality of Tellor oracle data feeds across multiple Tellor networks.
+This document contains the initial design.
 
 ## Background
 
