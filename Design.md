@@ -59,10 +59,12 @@ Tellormon will be a cross-platform front-end for an instance of the
 The `TelliotCore` application is a single-threaded Asynchrnous I/O application built using Python's
 [asyncio library](https://docs.python.org/3/library/asyncio.html).
 
-Once Tellormon starts, the user will be required to connect to a Tellor network using a `File->Connect to Network` menu item.
-A main docked window will open showing overall information about the connected network.  
+Tellormon will have both a command line interface (CLI) and graphical user interface (GUI).
+
+Once Tellormon starts, the user will be required to connect to a Tellor network.  In the GUI, a `File->Connect to Network` 
+menu item will open a main docked window showing overall information about the connected network.  
 
 Users will have access to a list of data feeds available on the network and can choose to `Monitor` a data feed.
-The `Monitor Data Feed` action will open a child window (docked) that will display information about that feed.
+In the GUI, the `Monitor Data Feed` action will open a child window (docked) that will display information about that feed.
 Users will be able to `Set an Alert` on the datafeed, choose an on-chain DataPoint from the feed, and submit a Dispute on a 
 DataPoint from the feed.
