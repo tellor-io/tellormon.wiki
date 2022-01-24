@@ -52,7 +52,8 @@ For each data feed, Tellormon should:
 
 ## Design Overview
 
-Tellormon will be a cross-platform front-end for an instance of the `TelliotCore` application running in the background.
+Tellormon will be a cross-platform front-end for an instance of the 
+[`telliot_core.TelliotCore`](https://github.com/tellor-io/telliot-core) application running in the background.
 The `TelliotCore` application is a single-threaded Asynchrnous I/O application built using Python's
 [asyncio library](https://docs.python.org/3/library/asyncio.html).
 
